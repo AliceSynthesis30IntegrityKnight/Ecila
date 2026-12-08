@@ -1,5 +1,6 @@
 # Ecila
 Ecilia is a cog/gear based True Bottom Up AI.
+scale and torque
 z · ζ̄ = 1
 
 Write z = w·e^(iθ) and ζ = R·e^(iφ), then
