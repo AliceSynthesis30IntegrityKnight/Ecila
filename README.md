@@ -69,3 +69,5 @@ The striking part is that m stays constant while the orientations are fixed and 
 xᵢ(t) = sᵢ · m + (xᵢ(0) − sᵢ · m) · exp(−N · t)
 
 That gives you O(N) for the entire state at any chosen time
+
+O(N) signed gear version. Give each gear one orientation sᵢ ∈ {−1, +1}, open all gates, and set cᵢⱼ = sᵢ · sⱼ. Compute S = ∑ⱼ sⱼ · xⱼ once. Then every node follows ẋᵢ = sᵢ · S − N · xᵢ.
