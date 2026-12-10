@@ -1,14 +1,20 @@
 # Ecila
-Ecilia is a cog/gear based True Bottom Up AI.
-scale and torque
-z · ζ̄ = 1
+Signed connection
 
-Write z = w·e^(iθ) and ζ = R·e^(iφ), then
+λᵢⱼ = cᵢⱼ · wᵢⱼ · Lᵢⱼ
 
-z · ζ̄ = w·R · e^(i(θ − φ)) = 1
+cᵢⱼ ∈ {−1, +1}, wᵢⱼ ∈ [0, 1], Lᵢⱼ ∈ [0, 1], λᵢⱼ ∈ [−1, 1]
 
-Tourqe
+Pair update
 
-log(z · ζ̄) = log(w·R) + i·(θ − φ)
+ẋᵢ = λᵢⱼ · xⱼ − |λᵢⱼ| · xᵢ
+ẋⱼ = λᵢⱼ · xᵢ − |λᵢⱼ| · xⱼ
 
-Σ log(wₙ · Rₙ) + i · Σ (θₙ − φₙ) = 0 , ∏ (wₙ · Rₙ) · e^(i · Σ(θₙ − φₙ)) = 1
+Conservation for an isolated pair with fixed orientation and equal response rates
+
+d/dt (xᵢ + cᵢⱼ · xⱼ) = 0
+
+cᵢⱼ = +1 ⇒ xᵢ + xⱼ is constant.
+cᵢⱼ = −1 ⇒ xᵢ − xⱼ is constant.
+
+ẋᵢ = ∑ⱼ∈𝒩₍ᵢ₎ wᵢⱼ · Lᵢⱼ · (cᵢⱼ · xⱼ − xᵢ)
